@@ -35,8 +35,8 @@ Optional, supported when present:
 
 ## Links
 
-* [[CurseForge](https://www.curseforge.com/minecraft/mc-mods/colonylink)](https://www.curseforge.com/minecraft/mc-mods/colonylink)
-* [[Issue tracker](https://github.com/am0rphe/ColonyLink/issues)](https://github.com/am0rphe/ColonyLink/issues)
+* [[CurseForge](https://www.curseforge.com/minecraft/mc-mods/colonylink)].
+* [[Issue tracker](https://github.com/am0rphe/ColonyLink/issues)].
 
 ## Translations
 

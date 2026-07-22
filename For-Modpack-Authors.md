@@ -36,9 +36,9 @@ Package loot is implemented with global loot modifiers, each scoped to an explic
 
 ## Compatibility notes
 
-Required: MineColonies and Applied Energistics 2.
+Required: MineColonies, Applied Energistics 2 and Domum Ornamentum.
 
-Optional and supported when present: Domum Ornamentum, AdvancedAE, Curios, Jade.
+Optional and supported when present: AdvancedAE, Curios, Jade.
 
 If you find a conflict with another mod, please open an issue. Compatibility reports from pack authors are genuinely useful, since I cannot test against every combination myself.
 

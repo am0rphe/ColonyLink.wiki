@@ -30,7 +30,7 @@ If you lower `wand_rf_capacity` below what a Clipboard is currently holding, the
 
 ## A Domum block shows No Pattern
 
-Your network has no pattern for that specific Domum variant. Click **No Pattern** to add it to the queue, then encode it in the Cutter tab of a [Warehouse Link Terminal](https://claude.ai/chat/Warehouse-Link-Terminal). See [Warehouse Link Terminal](Warehouse-Link-Terminal).
+Your network has no pattern for that specific Domum variant. Click **No Pattern** to add it to the queue, then encode it in the Cutter tab of a [Warehouse Link Terminal](https://github.com/am0rphe/ColonyLink/wiki/Warehouse-Link-Terminal). See [Warehouse Link Terminal](Warehouse-Link-Terminal).
 
 ## Two terminals show different Domum queues
 

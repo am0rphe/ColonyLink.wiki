@@ -19,7 +19,7 @@ respect_enchant_level_cap | true | Do not send enchanted gear above the builder'
 tool_substitution_in_list | false | Also substitute in the resource list, not just the priority line
 
 
-<p>Substitution is disabled entirely in <code>WAREHOUSE</code> delivery mode. See <a href="https://claude.ai/chat/Delivery-Modes">Delivery Modes</a> for why.</p>
+<p>Substitution is disabled entirely in <code>WAREHOUSE</code> delivery mode. See <a href="https://github.com/am0rphe/ColonyLink/wiki/Delivery-Modes">Delivery Modes</a> for why.</p>
 <h2>A known limitation</h2>
 <p>Some building schematics require an exact tool tier rather than "this or better". A mine upgrade might specifically want an iron pickaxe. Substitution optimises upward, so it will offer something better, and the schematic will not accept it.</p>
 <p>This is not currently handled. If you hit it, send the exact tool manually. Turning <code>enable_tool_upgrade</code> off is the heavier option if it bothers you often.</p></body></html><!--EndFragment-->
@@ -55,7 +55,7 @@ All of these live in the `[tools]` section:
 | `respect_enchant_level_cap` | `true` | Do not send enchanted gear above the builder's allowed level |
 | `tool_substitution_in_list` | `false` | Also substitute in the resource list, not just the priority line |
 
-Substitution is disabled entirely in `WAREHOUSE` delivery mode. See [[Delivery Modes](https://claude.ai/chat/Delivery-Modes)](Delivery-Modes) for why.
+Substitution is disabled entirely in `WAREHOUSE` delivery mode. See [[Delivery Modes](https://github.com/am0rphe/ColonyLink/wiki/Delivery-Modes)](Delivery-Modes) for why.
 
 ## A known limitation
 

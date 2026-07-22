@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Tool Substitution</h1>
+
 <p>MineColonies builders ask for tools by tier, and the tier they ask for is not always the tier they can use. A level five builder with an empty toolbox will happily put a wooden pickaxe on their request list. Sending them exactly that is technically correct and practically useless.</p>
 <p>ColonyLink can substitute a better tool from your network, picked to match the builder's level.</p>
 <h2>What it does</h2>

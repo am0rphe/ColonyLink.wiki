@@ -1,5 +1,3 @@
-# Getting Started
-
 This page takes you from an empty inventory to a builder pulling materials out of your ME network.
 
 ## What you need first

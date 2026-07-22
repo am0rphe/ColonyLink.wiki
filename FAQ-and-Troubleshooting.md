@@ -56,4 +56,4 @@ No. The entire point of the mod is the AE2 bridge, so Applied Energistics 2 is a
 
 ## Something else is broken
 
-Open an issue on [[GitHub](https://github.com/am0rphe/ColonyLink/issues)](https://github.com/am0rphe/ColonyLink/issues) with your MineColonies, AE2 and ColonyLink versions, and a log if the game crashed.
+Open an issue on [[GitHub](https://github.com/am0rphe/ColonyLink/issues)] with your MineColonies, AE2 and ColonyLink versions, and a log if the game crashed.

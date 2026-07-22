@@ -27,7 +27,7 @@ block_actions_if_no_power | true | Refuse actions at zero charge
 low_power_threshold_percent | 10 | When the bar turns red
 
 
-<p>Covered on <a href="https://claude.ai/chat/Finding-Packages">Finding Packages</a>.</p></body></html><!--EndFragment-->
+<p>Covered on <a href="https://github.com/am0rphe/ColonyLink/wiki/Finding-Packages">Finding Packages</a>.</p></body></html><!--EndFragment-->
 </body>
 </html># Configuration
 
@@ -88,7 +88,7 @@ Raising `ticker_interval_ticks` reduces server work on busy servers at the cost 
 | --- | --- | --- |
 | `send_target` | BUILDER | `BUILDER` or `WAREHOUSE` |
 
-Covered in detail on [[Delivery Modes](https://claude.ai/chat/Delivery-Modes)](Delivery-Modes).
+Covered in detail on [[Delivery Modes](https://github.com/am0rphe/ColonyLink/wiki/Delivery-Modes)](Delivery-Modes).
 
 ## [tools]
 
@@ -99,7 +99,7 @@ Covered in detail on [[Delivery Modes](https://claude.ai/chat/Delivery-Modes)](D
 | `respect_enchant_level_cap` | true | Honour MineColonies enchant caps |
 | `tool_substitution_in_list` | false | Substitute in the resource list too |
 
-Covered in detail on [[Tool Substitution](https://claude.ai/chat/Tool-Substitution)](Tool-Substitution).
+Covered in detail on [[Tool Substitution](https://github.com/am0rphe/ColonyLink/wiki/Tool-Substitution)](Tool-Substitution).
 
 ## [interface]
 
@@ -134,4 +134,4 @@ Only relevant if AdvancedAE is installed.
 | `package_from_raiders` | true | Packages from MineColonies raiders |
 | `package_raider_chance` | 0.15 | Chance per raider killed |
 
-Covered on [[Finding Packages](https://claude.ai/chat/Finding-Packages)](Finding-Packages).
+Covered on [[Finding Packages](https://github.com/am0rphe/ColonyLink/wiki/Finding-Packages)](Finding-Packages).

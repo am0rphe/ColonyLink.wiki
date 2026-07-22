@@ -38,14 +38,14 @@ The screen shows the builder's name, the building being worked on, its status, a
 
 Click **Send** on a row to push that stack to the builder, or **Send All** to do the lot. **Craft All** queues everything your network can autocraft.
 
-By default materials go directly into the Builder's Hut, which skips the courier entirely. A server can switch this so a courier delivers instead. See [[Delivery Modes](https://claude.ai/chat/Delivery-Modes)](Delivery-Modes) for the difference and why it matters.
+By default materials go directly into the Builder's Hut, which skips the courier entirely. A server can switch this so a courier delivers instead. See [[Delivery Modes](https://github.com/am0rphe/ColonyLink/wiki/Delivery-Modes)](Delivery-Modes) for the difference and why it matters.
 
 ## 6. Optional: the Warehouse Link Terminal
 
 Once you are comfortable with the basics, the **Warehouse Link Terminal** is worth building. It is an AE2 part that mounts on a cable and gives you the colony Warehouse and your ME network in one screen, with a crafting grid and a tab for encoding Domum Ornamentum patterns.
 
-That is covered on its own page: [[Warehouse Link Terminal](https://claude.ai/chat/Warehouse-Link-Terminal)](Warehouse-Link-Terminal).
+That is covered on its own page: [[Warehouse Link Terminal](https://github.com/am0rphe/ColonyLink/wiki/Warehouse-Link-Terminal)](Warehouse-Link-Terminal).
 
 ## If something is not working
 
-The header of the Clipboard is the first place to look. It tells you if the Redirector is linked, if the colony was found, and how much power you have left. [[FAQ and Troubleshooting](https://claude.ai/chat/FAQ-and-Troubleshooting)](FAQ-and-Troubleshooting) covers the common cases.
+The header of the Clipboard is the first place to look. It tells you if the Redirector is linked, if the colony was found, and how much power you have left. [[FAQ and Troubleshooting](https://github.com/am0rphe/ColonyLink/wiki/FAQ-and-Troubleshooting)](FAQ-and-Troubleshooting) covers the common cases.

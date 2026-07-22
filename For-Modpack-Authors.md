@@ -12,7 +12,7 @@ Everything gameplay related is in that one file. There is no common config to wo
 
 **`[delivery] send_target`** is the big one. `BUILDER` (the default) inserts materials straight into the hut and skips couriers entirely, which is fast and convenient. `WAREHOUSE` routes through the Warehouse so a courier still does the delivery, which keeps the colony logistics loop meaningful.
 
-If your pack is built around MineColonies as a progression system rather than a convenience, `WAREHOUSE` is probably the better fit. See [[Delivery Modes](https://github.com/am0rphe/ColonyLink/wiki/Delivery-Modes)](Delivery-Modes).
+If your pack is built around MineColonies as a progression system rather than a convenience, `WAREHOUSE` is probably the better fit. See [[Delivery Modes](https://github.com/am0rphe/ColonyLink/wiki/Delivery-Modes)].
 
 **`[energy]` costs** control how much the mod costs to use. Raising `send_cost_rf` and `craft_cost_rf` makes it a power sink rather than a free convenience. Setting them to 0 makes it purely quality of life.
 
@@ -20,7 +20,7 @@ If your pack is built around MineColonies as a progression system rather than a 
 
 **`[general] ticker_interval_ticks`** is your lever if you are worried about server load with a lot of players. Raising it means fewer refreshes of an open GUI.
 
-**`[loot]`** controls whether ColonyLink Packages appear in village chests and raider drops. Both sources can be disabled. See [[Finding Packages](https://github.com/am0rphe/ColonyLink/wiki/Finding-Packages)](Finding-Packages).
+**`[loot]`** controls whether ColonyLink Packages appear in village chests and raider drops. Both sources can be disabled. See [[Finding Packages](https://github.com/am0rphe/ColonyLink/wiki/Finding-Packages)].
 
 **`[tools] tool_substitution_in_list`** decides whether tool upgrades apply to the whole resource list or only the priority request. The default keeps it to the priority line, which is less surprising for players.
 

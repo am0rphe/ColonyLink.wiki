@@ -17,7 +17,7 @@ It also handles the parts of MineColonies that are normally tedious:
 
 If you have never used the mod, read [[Getting Started](https://github.com/am0rphe/ColonyLink/wiki/Getting-Started)](Getting-Started). It covers the first Clipboard through to a builder pulling materials out of your network.
 
-If you are setting the mod up for a server or a modpack, [[Configuration](https://github.com/am0rphe/ColonyLink/wiki/Configuration)] and [[For Modpack Authors](https://github.com/am0rphe/ColonyLink/wiki/For-Modpack-Authors)](For-Modpack-Authors) are the two pages you want.
+If you are setting the mod up for a server or a modpack, [[Configuration](https://github.com/am0rphe/ColonyLink/wiki/Configuration)] and [[For Modpack Authors](https://github.com/am0rphe/ColonyLink/wiki/For-Modpack-Authors)] are the two pages you want.
 
 ## Compatibility
 

@@ -1,7 +1,7 @@
 
 ColonyLink connects your MineColonies builders to an Applied Energistics 2 network. Instead of hauling materials to every construction site by hand, you link a builder once and send them what they need straight from your ME system.
 
-The mod is built for NeoForge 1.21.1 and needs both MineColonies and Applied Energistics 2 installed.
+The mod is built for NeoForge 1.21.1 and needs MineColonies, Domum Ornamentum and Applied Energistics 2 installed.
 
 ## What it actually does
 
@@ -25,10 +25,10 @@ Required:
 
 * MineColonies
 * Applied Energistics 2
+* Domum Ornamentum (pattern encoding and autocrafting)
 
 Optional, supported when present:
 
-* Domum Ornamentum (pattern encoding and autocrafting)
 * AdvancedAE (quantum computer craft submission)
 * Curios (the Clipboard fits in a charm, bracelet or hands slot)
 * Jade (Redirector tooltips)

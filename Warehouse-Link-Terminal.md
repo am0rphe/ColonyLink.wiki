@@ -4,7 +4,7 @@ The **Warehouse Link Terminal** is an AE2 part. It mounts on a cable like any ot
 
 Attach it to an ME cable on a powered network. Right click to open.
 
-To reach a colony Warehouse you also need a **Warehouse Link Card**, bound to the colony. Without a card the terminal still works as a plain ME terminal.
+To reach a colony Warehouse you also need a **Warehouse Link Card** in the card slot of the terminal. The card links itself to the colony when you insert it. See [Warehouse Link Card](Warehouse-Link-Card). Without a card the terminal still works as a plain ME terminal.
 
 ## Moving items
 
@@ -16,6 +16,8 @@ Both panels are live. You can click, shift click and drag between:
 * the built in 3x3 crafting grid
 
 The crafting grid works like a normal one, and it can pull ingredients from either side.
+
+With JEI installed, hovering an item in either panel and pressing the usual JEI keys shows its recipe or its uses. You can also search by mod with `@modname` and by tag with `#tag`.
 
 ## The Cutter tab
 

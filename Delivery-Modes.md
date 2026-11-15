@@ -29,4 +29,4 @@ For a curated modpack, `WAREHOUSE` is worth considering. It keeps couriers relev
 
 `send_target` lives in the server config, so it is authoritative. It is sent to every client when they join, and a player cannot override it locally. Set it once and it applies to everyone on the server.
 
-Changing it at runtime with `/colonylink config set` takes effect on the server straight away. Clients already connected pick up the new value the next time they reconnect.
+Changing it at runtime with `/colonylink config send_target WAREHOUSE` (or `BUILDER`) takes effect on the server straight away. Clients already connected pick up the new value the next time they reconnect.
